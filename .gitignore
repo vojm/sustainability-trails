@@ -1,0 +1,10 @@
+node_modules
+dist
+test-results
+playwright-report
+*.local
+.claude
+
+# Team documents, kept out because the repository may be public. Delete these lines to include them.
+Punggol-Prototype-Handover.md
+Punggol-in-Plain-Sight.pdf

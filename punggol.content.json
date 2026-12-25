@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "title": "Punggol in Plain Sight",
+  "trails": [
+    {
+      "id": "waterway",
+      "name": "Waterway",
+      "stopIds": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "northshore",
+      "name": "Northshore",
+      "stopIds": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "W1",
+      "name": "Punggol Discovery Cube",
+      "kind": "choice",
+      "question": "Two reservoirs need a connection. What would you build?",
+      "action": "Compare the designs",
+      "reveal": "A pipeline was proposed first. The open waterway connects the reservoirs and gives people a waterfront to share. It opened on 23 October 2011.",
+      "studentPrompt": "What could neighbours do beside an open channel that a buried pipe alone would not offer?",
+      "teacherNote": "Accept either choice with a reason. Ask learners to distinguish the original proposal from the completed project.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "options": [
+        {
+          "id": "pipe",
+          "label": "Build a pipeline",
+          "effect": "A buried link can carry water while leaving space above it for other uses."
+        },
+        {
+          "id": "channel",
+          "label": "Create a waterway",
+          "effect": "The exposed channel creates a waterfront. Imagine where a family could stop on a walk."
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "My Waterway@Punggol",
+      "kind": "rain",
+      "question": "What happens to rain that lands on this path?",
+      "action": "Make it rain",
+      "reveal": "An eco-drain catches water flowing off the path. Filter material helps remove dirt before the water reaches the waterway. Aerators do a different job. They help oxygen dissolve in the water.",
+      "studentPrompt": "Which part catches runoff before it reaches the waterway?",
+      "teacherNote": "Look for the eco-drain. Ask which feature works in the water itself and why.",
+      "sourceIds": [
+        "S3"
+      ],
+      "steps": [
+        "Rain falls on the path.",
+        "Runoff enters the eco-drain and passes through filter material.",
+        "A drainage pipe carries water towards the waterway."
+      ],
+      "comparison": {
+        "place": "New York City, USA",
+        "text": "Street rain gardens let some runoff soak into the soil. Where does the water go in each design?",
+        "sourceIds": [
+          "S10"
+        ]
+      }
+    },
+    {
+      "id": "W3",
+      "name": "Treelodge@Punggol",
+      "kind": "deck",
+      "question": "What is underneath this garden?",
+      "action": "Lift the Eco-Deck",
+      "reveal": "Residents share a landscaped space on the roof of a car park. The same site makes room for vehicles and people at different levels.",
+      "studentPrompt": "Who could use the space above the cars?",
+      "teacherNote": "Ask for an everyday use, such as meeting neighbours or playing outdoors.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "id": "N1",
+      "name": "Northshore Plaza I",
+      "kind": "walk",
+      "question": "I have just stepped off the train at Samudera. How can I reach the waterfront under shelter?",
+      "action": "Trace the sheltered walk",
+      "reveal": "A naturally ventilated walkway links the light rail station, homes and plaza towards the waterfront.",
+      "studentPrompt": "What helps someone walking here on a rainy day?",
+      "teacherNote": "Discuss shelter and access. Invite learners to consider wheelchair users and families with pushchairs.",
+      "sourceIds": [
+        "S7"
+      ]
+    },
+    {
+      "id": "N2",
+      "name": "Northshore residential block",
+      "kind": "waste",
+      "question": "Where does a bag of general rubbish go after it leaves your floor?",
+      "action": "Reveal the waste route",
+      "reveal": "During collection, air suction pulls waste through underground pipes towards a central collection point. This can reduce truck visits to individual blocks. Residents still separate recyclables using a different chute.",
+      "studentPrompt": "What does the system move, and who still has to sort items?",
+      "teacherNote": "Look for both the underground journey and the resident’s responsibility. A collection point is not the final disposal destination.",
+      "sourceIds": [
+        "S5",
+        "S6"
+      ],
+      "steps": [
+        "The bag drops down the general waste chute.",
+        "During a collection cycle, suction moves waste along an underground pipe.",
+        "Waste arrives at a central collection point."
+      ],
+      "comparison": {
+        "place": "Hammarby Sjöstad, Sweden",
+        "text": "This Stockholm neighbourhood also uses underground waste collection. Where might fewer collection vehicles make a difference?",
+        "sourceIds": [
+          "S11"
+        ]
+      }
+    },
+    {
+      "id": "N3",
+      "name": "Roof terrace and Northshore Plaza II",
+      "kind": "pond",
+      "question": "What does a dragonfly need that a playground cannot provide?",
+      "action": "Find the pond",
+      "reveal": "The pond near Northshore Plaza provides aquatic habitat. The surrounding landscape gives people and wildlife space in the neighbourhood.",
+      "studentPrompt": "How would you make space for both wildlife and visitors?",
+      "teacherNote": "Ask for a design idea that protects the pond while people enjoy the surroundings.",
+      "sourceIds": [
+        "S7",
+        "S8"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "label": "Early Punggol",
+      "description": "Fishing communities and farms shaped the area.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "label": "1996",
+      "description": "The Punggol 21 blueprint set out a vision for a waterfront town.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "label": "2007",
+      "description": "Revised plans placed a waterway at the heart of the town.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "label": "2011",
+      "description": "Punggol Waterway opened on 23 October.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "reflection": "Your school or estate is redesigning a courtyard. What would you bring into view or put underground? Who would benefit, and what concern would you check with them?",
+  "sources": {
+    "S1": {
+      "title": "HDB — Punggol history",
+      "url": "https://www.hdb.gov.sg/about-us/our-towns-and-estates/punggol"
+    },
+    "S2": {
+      "title": "National Archives — Opening of Punggol Waterway, 23 October 2011",
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20111031007/opening_of_punggol_waterway.pdf"
+    },
+    "S3": {
+      "title": "HDB — My Waterway@Punggol, especially sections 3 and 4",
+      "url": "https://www.hdb.gov.sg/-/media/managing-my-home/living-in-my-community/practising-ecoliving/sustainability-trails/explorer-trail/my-waterwaypunggol-brochure.pdf"
+    },
+    "S4": {
+      "title": "HDB — Treelodge@Punggol design",
+      "url": "https://www.hdb.gov.sg/cs/infoweb/-/media/doc/BRI/treelodge-punggol-ebook.ashx"
+    },
+    "S5": {
+      "title": "HDB — Northshore Residences I & II, precinct panel",
+      "url": "https://www.mynicehome.gov.sg/wp-content/uploads/2020/07/NorthshoreResidencesPrecinctPanel.pdf"
+    },
+    "S6": {
+      "title": "JTC — Punggol waste collection",
+      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/punggol-to-be-a-full-fledged-smart-town-punggol-will-demonstrate-future-living-in-singapore"
+    },
+    "S7": {
+      "title": "HDB — Northshore Plaza",
+      "url": "https://www.hdb.gov.sg/managing-my-home/living-in-my-community/exploring-my-neighbourhood/explore-my-town/punggol/northshore-plaza"
+    },
+    "S8": {
+      "title": "MOE — HDB Sustainability Trails",
+      "url": "https://necrg.moe.edu.sg/ne-experiences-for-students/ne-related-learning-journeys/hdb-sustainability-trails/"
+    },
+    "S9": {
+      "title": "HDB — Existing Punggol Northshore Virtual Guide",
+      "url": "https://assets.hdb.gov.sg/about-us/research-and-innovation/punggol-northshore/virtualguide.html"
+    },
+    "S10": {
+      "title": "NYC DEP — Rain gardens",
+      "url": "https://www.nyc.gov/site/dep/water/green-infrastructure-streets-sidewalks.page"
+    },
+    "S11": {
+      "title": "Envac — Hammarby Sjöstad, Stockholm (supplier account)",
+      "url": "https://www.envacgroup.com/news/hammarby-sjostad-stockholm-35-years-of-automated-waste-collection-shaping-sustainable-urban-development/"
+    },
+    "S12": {
+      "title": "Australian Museum — Spark",
+      "url": "https://australian.museum/exhibition/spark/"
+    },
+    "S13": {
+      "title": "Climate Interactive — En-ROADS at MIT Museum",
+      "url": "https://www.climateinteractive.org/blog/en-roads-featured-in-new-mit-museum/"
+    },
+    "S14": {
+      "title": "Circus — California Academy of Sciences tour case study",
+      "url": "https://circus360.uk/work/california-academy-of-sciences-green-building-virtual-tour/"
+    }
+  }
+}

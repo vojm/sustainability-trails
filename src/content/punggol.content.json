@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "title": "Punggol in Plain Sight",
+  "trails": [
+    {
+      "id": "waterway",
+      "name": "Waterway",
+      "stopIds": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "northshore",
+      "name": "Northshore",
+      "stopIds": [
+        "N1",
+        "N2",
+        "N3"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "W1",
+      "name": "Punggol Discovery Cube",
+      "kind": "choice",
+      "question": "Two reservoirs need a connection. What would you build?",
+      "action": "Compare the designs",
+      "reveal": "A pipeline was proposed first. The open waterway connects the reservoirs and gives people a waterfront to share. It opened on 23 October 2011.",
+      "studentPrompt": "What could neighbours do beside an open channel that a buried pipe alone would not offer?",
+      "teacherNote": "Accept either choice with a reason. Ask learners to distinguish the original proposal from the completed project.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "options": [
+        {
+          "id": "pipe",
+          "label": "Build a pipeline",
+          "effect": "A buried link can carry water while leaving space above it for other uses."
+        },
+        {
+          "id": "channel",
+          "label": "Create a waterway",
+          "effect": "The exposed channel creates a waterfront. Imagine where a family could stop on a walk."
+        }
+      ],
+      "feature": "An open waterway",
+      "teaser": "Decide how to join two reservoirs",
+      "prediction": {
+        "question": "Which design do you think planners proposed first?",
+        "options": [
+          "A buried pipeline",
+          "An open waterway"
+        ],
+        "afterword": "A pipeline was the first proposal. The open waterway is what was built."
+      },
+      "deeper": "In the speech that opened the waterway, the pipeline is described as the practical plan for joining the two reservoirs. The open channel does that same job, and people can also walk beside it.",
+      "terms": [
+        "reservoir"
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "My Waterway@Punggol",
+      "kind": "rain",
+      "question": "What happens to rain that lands on this path?",
+      "action": "Make it rain",
+      "reveal": "An eco-drain catches water flowing off the path. Filter material helps remove dirt before the water reaches the waterway. Aerators do a different job. They help oxygen dissolve in the water.",
+      "studentPrompt": "Which part catches runoff before it reaches the waterway?",
+      "teacherNote": "Look for the eco-drain. Ask which feature works in the water itself and why.",
+      "sourceIds": [
+        "S3"
+      ],
+      "steps": [
+        "Rain falls on the path.",
+        "Runoff enters the eco-drain and passes through filter material.",
+        "A drainage pipe carries water towards the waterway."
+      ],
+      "comparison": {
+        "place": "New York City, USA",
+        "text": "Street rain gardens let some runoff soak into the soil. Where does the water go in each design?",
+        "sourceIds": [
+          "S10"
+        ]
+      },
+      "feature": "An eco-drain under the path",
+      "teaser": "Follow the rain below your feet",
+      "prediction": {
+        "question": "Where do you think rain on this path goes first?",
+        "options": [
+          "Straight into the waterway",
+          "Into a planted dip beside the path",
+          "It stays on the path"
+        ],
+        "afterword": "It flows into the eco-drain, a planted dip beside the path."
+      },
+      "deeper": "HDB’s guide to the waterway draws the eco-drain as a shallow, stone-lined dip. Water sinks through it to a drainage pipe that leads to the waterway.",
+      "terms": [
+        "runoff",
+        "eco-drain"
+      ],
+      "aerator": {
+        "label": "Aerator",
+        "text": "This aerator sprays water into the air. That helps oxygen dissolve in the water. It does not filter out dirt.",
+        "alt": "An aerator floats on the waterway and throws up a low ring of spray. Small circles marked O₂ pass from the air into the water. The eco-drain is not involved."
+      },
+      "comparisonSteps": {
+        "here": [
+          "Path",
+          "Eco-drain",
+          "Drainage pipe",
+          "Waterway"
+        ],
+        "there": [
+          "Street",
+          "Rain garden",
+          "Soil below"
+        ]
+      }
+    },
+    {
+      "id": "W3",
+      "name": "Treelodge@Punggol",
+      "kind": "deck",
+      "question": "What is underneath this garden?",
+      "action": "Lift the Eco-Deck",
+      "reveal": "Residents share a landscaped space on the roof of a car park. The same site makes room for vehicles and people at different levels.",
+      "studentPrompt": "Who could use the space above the cars?",
+      "teacherNote": "Ask for an everyday use, such as meeting neighbours or playing outdoors.",
+      "sourceIds": [
+        "S4"
+      ],
+      "feature": "A garden above a car park",
+      "teaser": "Lift a garden to see what it covers",
+      "prediction": {
+        "question": "What do you predict is under the garden?",
+        "options": [
+          "Solid ground",
+          "A car park",
+          "A water tank"
+        ],
+        "afterword": "It is a car park. The garden is its roof."
+      },
+      "deeper": "The Eco-Deck is raised, so “underneath” does not mean underground. Cars park beneath the deck and the garden sits on top.",
+      "terms": [
+        "Eco-Deck"
+      ],
+      "worksheetPrompt": "Who could share this garden, and what would they do there?"
+    },
+    {
+      "id": "N1",
+      "name": "Northshore Plaza I",
+      "kind": "walk",
+      "question": "I have just stepped off the train at Samudera. How can I reach the waterfront under shelter?",
+      "action": "Trace the sheltered walk",
+      "reveal": "A naturally ventilated walkway links the light rail station, homes and plaza towards the waterfront.",
+      "studentPrompt": "What helps someone walking here on a rainy day?",
+      "teacherNote": "Discuss shelter and access. Invite learners to consider wheelchair users and families with pushchairs.",
+      "sourceIds": [
+        "S7"
+      ],
+      "feature": "A sheltered walkway",
+      "teaser": "Find a dry way to the waterfront",
+      "setting": "You are at Samudera, a light rail transit (LRT) station.",
+      "prediction": {
+        "question": "Which way would keep you dry?",
+        "options": [
+          "Along the open road",
+          "Under the covered walkway",
+          "Across the open plaza"
+        ],
+        "afterword": "The covered walkway keeps the rain off and leads towards the waterfront."
+      },
+      "route": [
+        {
+          "label": "Samudera LRT station",
+          "text": "Step off the train and leave the station."
+        },
+        {
+          "label": "Homes",
+          "text": "The covered walkway passes nearby homes."
+        },
+        {
+          "label": "Northshore Plaza shops",
+          "text": "The same shelter reaches the shops."
+        },
+        {
+          "label": "Towards the waterfront",
+          "text": "Carry on towards the sea."
+        }
+      ],
+      "deeper": "“Naturally ventilated” means that outdoor air can move through. The sides of the walkway are open.",
+      "terms": [
+        "LRT"
+      ]
+    },
+    {
+      "id": "N2",
+      "name": "Northshore residential block",
+      "kind": "waste",
+      "question": "Where does a bag of general rubbish go after it leaves your floor?",
+      "action": "Reveal the waste route",
+      "reveal": "During collection, air suction pulls waste along a pipe in the basement to a central collection point. This cuts the need to collect rubbish at the foot of each block. Residents still separate recyclables using a different chute.",
+      "studentPrompt": "What does the system move, and who still has to sort items?",
+      "teacherNote": "Look for both the underground journey and the resident’s responsibility. A collection point is not the final disposal destination.",
+      "sourceIds": [
+        "S15",
+        "S16",
+        "S17",
+        "S6"
+      ],
+      "steps": [
+        "The bag drops down the general waste chute.",
+        "During a collection cycle, suction moves waste along the pipe in the basement.",
+        "Waste arrives at a central collection point."
+      ],
+      "comparison": {
+        "place": "Hammarby Sjöstad, Sweden",
+        "text": "This Stockholm neighbourhood also uses underground waste collection. Where might fewer collection vehicles make a difference?",
+        "sourceIds": [
+          "S11"
+        ]
+      },
+      "feature": "A waste pipe in the basement",
+      "teaser": "Drop a bag and see where it goes",
+      "setting": "The team’s visit began in this basement car park. A wide pipe runs along the side wall, where crews can reach it for repairs.",
+      "prediction": {
+        "question": "Where do you think the bag goes after the chute?",
+        "options": [
+          "A truck collects it from this block",
+          "Through a pipe under the estate",
+          "It stays under the block"
+        ],
+        "afterword": "Air suction pulls it along a pipe in the basement to a central collection point."
+      },
+      "deeper": "The part of the pipe that the team saw is fixed to the car park wall. It is not buried in soil, so crews can reach it for maintenance. JTC, the agency developing Punggol Digital District, describes underground waste collection as a way to cut the traffic, noise, pests and smells that come with conventional collection.",
+      "terms": [
+        "air suction",
+        "collection point"
+      ],
+      "sorting": {
+        "question": "Who still needs to separate recyclables?",
+        "options": [
+          {
+            "id": "system",
+            "label": "The pipe system"
+          },
+          {
+            "id": "people",
+            "label": "The residents"
+          }
+        ],
+        "answer": "people",
+        "reveal": "Residents do. Each floor has a separate chute for recyclables, so sorting happens before anything is dropped.",
+        "note": "This picture shows the two chutes only. It does not show where the recyclables chute leads."
+      },
+      "comparisonSteps": {
+        "here": [
+          "General waste chute",
+          "Pipe in the basement",
+          "Central collection point"
+        ],
+        "there": [
+          "Waste inlet",
+          "Underground pipe",
+          "Collection terminal"
+        ]
+      }
+    },
+    {
+      "id": "N3",
+      "name": "Roof terrace and Northshore Plaza II",
+      "kind": "pond",
+      "question": "What does a dragonfly need that a playground cannot provide?",
+      "action": "Find the pond",
+      "reveal": "The pond near Northshore Plaza provides aquatic habitat. The surrounding landscape gives people and wildlife space in the neighbourhood.",
+      "studentPrompt": "How would you make space for both wildlife and visitors?",
+      "teacherNote": "Ask for a design idea that protects the pond while people enjoy the surroundings.",
+      "sourceIds": [
+        "S7",
+        "S8"
+      ],
+      "feature": "A pond where wildlife can live",
+      "teaser": "Look for a dragonfly’s home",
+      "setting": "You are on a roof terrace with places to play and sit. Northshore Plaza II is a short walk away.",
+      "prediction": {
+        "question": "What do you think a dragonfly needs most?",
+        "options": [
+          "Somewhere high to perch",
+          "Fresh water",
+          "Open paving"
+        ],
+        "afterword": "It needs fresh water. Dragonflies lay eggs in or near water and their young live in it."
+      },
+      "deeper": "Seeing a dragonfly tells you there is habitat nearby. It does not prove that the air is clean.",
+      "terms": [
+        "habitat"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "label": "Early Punggol",
+      "description": "Fishing communities and farms shaped the area.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "label": "1996",
+      "description": "The Punggol 21 blueprint set out a vision for a waterfront town.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "label": "2007",
+      "description": "Revised plans placed a waterway at the heart of the town.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "label": "2011",
+      "description": "Punggol Waterway opened on 23 October.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "reflection": "Your school or estate is redesigning a courtyard. What would you bring into view or put underground? Who would benefit, and what concern would you check with them?",
+  "sources": {
+    "S1": {
+      "title": "HDB — Punggol history",
+      "url": "https://www.hdb.gov.sg/about-us/our-towns-and-estates/punggol"
+    },
+    "S2": {
+      "title": "National Archives — Opening of Punggol Waterway, 23 October 2011",
+      "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/20111031007/opening_of_punggol_waterway.pdf"
+    },
+    "S3": {
+      "title": "HDB — My Waterway@Punggol, especially sections 3 and 4",
+      "url": "https://www.hdb.gov.sg/-/media/managing-my-home/living-in-my-community/practising-ecoliving/sustainability-trails/explorer-trail/my-waterwaypunggol-brochure.pdf"
+    },
+    "S4": {
+      "title": "HDB — Treelodge@Punggol brochure",
+      "url": "https://www.hdb.gov.sg/-/media/managing-my-home/living-in-my-community/practising-ecoliving/sustainability-trails/explorer-trail/treelodgepunggol-brochure.pdf"
+    },
+    "S5": {
+      "title": "HDB — Northshore Residences I & II, precinct panel",
+      "url": "https://www.mynicehome.gov.sg/wp-content/uploads/2020/07/NorthshoreResidencesPrecinctPanel.pdf",
+      "linkNote": "This link did not open when checked on 25 December 2026. The team needs to find a current copy."
+    },
+    "S6": {
+      "title": "JTC — Punggol waste collection",
+      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/punggol-to-be-a-full-fledged-smart-town-punggol-will-demonstrate-future-living-in-singapore"
+    },
+    "S7": {
+      "title": "HDB — Northshore Plaza",
+      "url": "https://www.hdb.gov.sg/managing-my-home/living-in-my-community/exploring-my-neighbourhood/explore-my-town/punggol/northshore-plaza"
+    },
+    "S8": {
+      "title": "MOE — HDB Sustainability Trails",
+      "url": "https://necrg.moe.edu.sg/ne-experiences-for-students/ne-related-learning-journeys/hdb-sustainability-trails/"
+    },
+    "S9": {
+      "title": "HDB — Existing Punggol Northshore Virtual Guide",
+      "url": "https://assets.hdb.gov.sg/about-us/research-and-innovation/punggol-northshore/virtualguide.html"
+    },
+    "S10": {
+      "title": "NYC DEP — Rain gardens",
+      "url": "https://www.nyc.gov/site/dep/water/green-infrastructure-streets-sidewalks.page"
+    },
+    "S11": {
+      "title": "Envac — Hammarby Sjöstad, Stockholm (supplier account)",
+      "url": "https://www.envacgroup.com/news/hammarby-sjostad-stockholm-35-years-of-automated-waste-collection-shaping-sustainable-urban-development/"
+    },
+    "S12": {
+      "title": "Australian Museum — Spark",
+      "url": "https://australian.museum/exhibition/spark/"
+    },
+    "S13": {
+      "title": "Climate Interactive — En-ROADS at MIT Museum",
+      "url": "https://www.climateinteractive.org/blog/en-roads-featured-in-new-mit-museum/"
+    },
+    "S14": {
+      "title": "Circus — California Academy of Sciences tour case study",
+      "url": "https://circus360.uk/work/california-academy-of-sciences-green-building-virtual-tour/"
+    },
+    "S15": {
+      "title": "Ministry of National Development — Pneumatic waste collection in HDB estates, 2024",
+      "url": "https://www.mnd.gov.sg/newsroom/parliament-matters/q-as/view/written-answer-by-ministry-of-national-development-on-hdb-estates-with-pneumatic-waste-conveyance-system-and-cost-benefit-analysis-of-these-systems"
+    },
+    "S16": {
+      "title": "National Environment Agency — Recycling chutes and waste collection, 2017",
+      "url": "https://www.nea.gov.sg/media/news-and-advisory/new-non-landed-private-residential-developments-to-have-improved-recycling-waste-collection-infrastructure"
+    },
+    "S17": {
+      "title": "HDB — Smart HDB homes and plans for Punggol Northshore, 2014",
+      "url": "https://www.mddi.gov.sg/newsroom/smart-hdb-homes-of-the-future/"
+    }
+  },
+  "subtitle": "What should a town put underground, and what should everyone get to see?",
+  "invitation": "Choose a place in the model and look beneath the surface.",
+  "glossary": {
+    "HDB": "Housing & Development Board, the agency that builds Singapore’s public housing.",
+    "LRT": "Light rail transit, a small train that links homes to the wider rail network.",
+    "reservoir": "A lake that stores water for people to use.",
+    "runoff": "Rain that flows over a surface instead of soaking in.",
+    "eco-drain": "A planted dip beside a path that catches runoff and filters it.",
+    "aeration": "Mixing air with water so that oxygen can dissolve in it.",
+    "Eco-Deck": "A planted roof over a car park, shared by residents.",
+    "air suction": "Moving air that pulls things along a pipe, like a vacuum cleaner.",
+    "collection point": "Where waste from many blocks is gathered before a truck takes it away.",
+    "habitat": "A place that gives a plant or animal what it needs to live."
+  },
+  "comparison": {
+    "title": "What belongs in plain sight?",
+    "intro": "Punggol gives two different answers. Each one changes an ordinary day.",
+    "sides": [
+      {
+        "id": "view",
+        "title": "Bring it into view",
+        "stopId": "W1",
+        "text": "The open waterway carries water between reservoirs where everyone can see it.",
+        "everyday": "A walk home can follow the water."
+      },
+      {
+        "id": "below",
+        "title": "Keep it below ground",
+        "stopId": "N2",
+        "text": "A pipe below the homes carries general waste to a central collection point.",
+        "everyday": "Fewer collection trucks may need to stop outside each block."
+      }
+    ]
+  },
+  "courtyard": {
+    "title": "Redesign a familiar courtyard",
+    "intro": "Think of a school or estate you know. Decide what people should see, then watch the drawing change.",
+    "items": [
+      {
+        "id": "rain",
+        "label": "Rainwater",
+        "view": {
+          "label": "Planted channel",
+          "gain": "people can see where the rain goes"
+        },
+        "below": {
+          "label": "Buried drain",
+          "gain": "the ground above stays free to use"
+        }
+      },
+      {
+        "id": "waste",
+        "label": "Rubbish",
+        "view": {
+          "label": "Bins outside",
+          "gain": "everyone can see and reach the bins"
+        },
+        "below": {
+          "label": "Underground pipe",
+          "gain": "bins no longer take up the courtyard"
+        }
+      },
+      {
+        "id": "parking",
+        "label": "Parking",
+        "view": {
+          "label": "Cars at ground level",
+          "gain": "drivers can park close by"
+        },
+        "below": {
+          "label": "Cars under a garden",
+          "gain": "a garden and parking share one plot"
+        }
+      }
+    ],
+    "people": [
+      "Young children",
+      "Older residents",
+      "Wheelchair users",
+      "Cleaners and repair staff",
+      "Drivers"
+    ],
+    "concerns": [
+      "Is it easy to reach?",
+      "Is it safe to be near?",
+      "Who looks after it?",
+      "What happens when it breaks?"
+    ]
+  }
+}
